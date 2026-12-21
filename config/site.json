@@ -1,0 +1,152 @@
+{
+  "version": 2,
+  "account": {
+    "name": "",
+    "uid": "",
+    "profile": "",
+    "red_id": "",
+    "identity": "",
+    "note": "由 scripts/account.py use <key> 从 config/accounts.json 渲染写入，勿手改。首次使用见 references/setup.md。"
+  },
+  "paths": {
+    "root": ""
+  },
+  "image": {
+    "model": "gpt-image-2",
+    "size": "9:16",
+    "draft_resolution": "1k",
+    "final_resolution": "2k",
+    "width": 1290,
+    "height": 2796,
+    "profile": ""
+  },
+  "style": {
+    "preset": "film",
+    "negative": "画面中不要出现任何文字、字母、数字、水印、logo、签名"
+  },
+  "watermark": {
+    "enabled": true,
+    "text": "",
+    "format": "@{text} | 小红书",
+    "opacity": 0.58,
+    "y": 0.78,
+    "size_ratio": 0.064,
+    "min_size": 52,
+    "note": "由 account.py use 渲染为当前账号名；水印样式（format/opacity/y/size_ratio）保持全局不变。"
+  },
+  "tags": {
+    "content": [
+      "iPhone壁纸",
+      "iPhone手机壁纸",
+      "手机壁纸",
+      "壁纸",
+      "3D景深壁纸",
+      "高清壁纸",
+      "苹果壁纸",
+      "氛围感壁纸",
+      "治愈系壁纸",
+      "治愈系风景壁纸",
+      "风景壁纸"
+    ],
+    "crowd": [
+      "神仙壁纸",
+      "极简壁纸",
+      "情侣壁纸",
+      "宫崎骏",
+      "吉卜力风"
+    ],
+    "scene": [
+      "换壁纸",
+      "壁纸分享",
+      "锁屏壁纸",
+      "ins风壁纸",
+      "田园风光",
+      "云朵壁纸"
+    ]
+  },
+  "free": {
+    "hours": 24
+  },
+  "purchase": {
+    "enabled": false,
+    "channel": "手机端关联商品链接，电脑端不支持",
+    "url": ""
+  },
+  "pan": {
+    "provider": "baidu",
+    "root_folder": "壁纸分享",
+    "expire_days": 0,
+    "note": "固定提取码 + 永久有效；每套一个文件夹",
+    "local_mirror": "壁纸分享"
+  },
+  "post": {
+    "image_count": 2,
+    "caption_style": "poetic",
+    "pinned_free": "24 小时限免，取图方式在主页简介里，欢迎礼貌拿图，不看小窗，按评论顺序分享。",
+    "pinned_comment": "24h❤️⭐️💬☑️礼貌取图。",
+    "allow_download": false,
+    "multidevice_line": "手机、平板、手表、电脑都有，先更手机款。"
+  },
+  "mockup": {
+    "style": "multi",
+    "file": "mockup-multi.jpg",
+    "in_post": true,
+    "position": -1
+  },
+  "devices": {
+    "phone": {
+      "ratio": "9:16",
+      "size": [
+        1290,
+        2796
+      ],
+      "label": "iPhone 锁屏 / 桌面",
+      "ratio_label": "9:19.5"
+    },
+    "square": {
+      "ratio": "1:1",
+      "size": [
+        1200,
+        1200
+      ],
+      "label": "Apple Watch / 头像",
+      "ratio_label": "1:1"
+    },
+    "pad_v": {
+      "ratio": "3:4",
+      "size": [
+        2048,
+        2732
+      ],
+      "label": "iPad 竖屏",
+      "ratio_label": "3:4"
+    },
+    "pad_h": {
+      "ratio": "4:3",
+      "size": [
+        2732,
+        2048
+      ],
+      "label": "iPad 横屏",
+      "ratio_label": "4:3"
+    },
+    "desktop": {
+      "ratio": "16:9",
+      "size": [
+        2880,
+        1620
+      ],
+      "label": "Mac / 电脑",
+      "ratio_label": "16:9"
+    }
+  },
+  "product": {
+    "price": "",
+    "link": "",
+    "shop": "",
+    "no_resale": true,
+    "note": "由 account.py use 渲染为当前账号店铺名（可选）。"
+  },
+  "_configured": false,
+  "_note": "本文件是运行时配置。个人/账号数据已抽象到 config/accounts.json，通过 scripts/account.py use <key> 写入本文件。上传/分享前确认已脱敏。"
+}

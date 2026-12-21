@@ -1,0 +1,22 @@
+{
+  "_readme": [
+    "多账号注册表：每个 key 是一个小红书账号，value 里记录它对应的 ego lite 身份档位（egolite_profile）与账号身份数据。",
+    "这个文件是本 skill 唯一存放个人/账号数据的地方。填好后运行 python3 scripts/account.py use <key>，",
+    "脚本会把该账号渲染进 config/site.json 的 account.* / paths.root / watermark.text / product.shop，所有脚本随即生效。",
+    "字段说明：",
+    "  label           显示名，方便 list 时辨认（如「主壁纸号」「壁纸二号」）",
+    "  egolite_profile  ego lite 里的身份档位名，必须和 profiles() 列出的完全一致（如 Profile X）。发布/生图用它建 TaskSpace",
+    "  name            小红书账号名，发布前脚本用它核对笔记管理顶部，必须与页面一致",
+    "  red_id          小红书号（主页展示号），仅备查",
+    "  uid             小红书 uid，备查",
+    "  identity        短标识（如 wallpaper），备查",
+    "  watermark_text  成片水印文字，通常等于 name；留空则回退用 name",
+    "  data_root       该账号的数据根目录绝对路径（items/ 与 壁纸分享/ 都在其下）。多账号务必分开，避免台账串号",
+    "  shop            商品店铺名（可选，cell 上架文案用）",
+    "  omnidoc_profile omnidoc 网页端生图登录所在的 ego 身份档位（可能不同于发图账号），留空则用 ego 默认档",
+    "填写步骤见 references/setup.md。上传/分享本 skill 前，请清空 accounts 与 active 并复位 site.json。"
+  ],
+  "version": 1,
+  "active": "",
+  "accounts": {}
+}
